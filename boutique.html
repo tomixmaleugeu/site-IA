@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aspi'Promo, boutique de démonstration d'aspirateurs à prix réduits.">
+  <title>Aspi'Promo — Les bonnes affaires aspiration</title>
+  <link rel="stylesheet" href="boutique.css">
+</head>
+<body>
+  <div class="announcement">Offres de démonstration · Jusqu’à -40 % sur une sélection</div>
+  <header class="store-header">
+    <a class="brand" href="boutique.html" aria-label="Aspi'Promo, accueil">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aspi<span class="brand-accent">'Promo</span></span>
+    </a>
+    <nav aria-label="Navigation de la boutique">
+      <a href="#produits">Nos aspirateurs</a>
+      <a href="#avantages">Nos avantages</a>
+    </nav>
+    <button class="cart-button" id="open-cart" type="button" aria-haspopup="dialog">
+      Panier <span id="cart-count" class="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LA PROPRETÉ, AU BON PRIX</p>
+        <h1>Un intérieur nickel.<br><span>Un prix léger.</span></h1>
+        <p class="hero-description">Découvrez notre sélection d’aspirateurs pour chaque maison : balais sans fil, robots malins et modèles puissants.</p>
+        <a class="primary-button" href="#produits">Voir les offres <span aria-hidden="true">→</span></a>
+        <p class="demo-note">Boutique fictive — prix et offres à titre de démonstration.</p>
+      </div>
+      <div class="hero-art">
+        <span class="hero-spark spark-one" aria-hidden="true">✦</span>
+        <span class="hero-spark spark-two" aria-hidden="true">✦</span>
+        <img class="hero-vacuum" src="images/aspirateur-balai.svg" alt="Aspirateur balai FlexiClean sans fil">
+        <span class="hero-sticker">JUSQU’À<br><strong>-40 %</strong></span>
+      </div>
+    </section>
+
+    <section class="benefits" id="avantages" aria-label="Avantages">
+      <div><span aria-hidden="true">✓</span><p><strong>Prix mini</strong><br>Des offres toute l’année</p></div>
+      <div><span aria-hidden="true">↗</span><p><strong>Livraison offerte</strong><br>Dès 50 € d’achat</p></div>
+      <div><span aria-hidden="true">↺</span><p><strong>Retour facile</strong><br>Sous 30 jours</p></div>
+    </section>
+
+    <section class="products-section" id="produits">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LA SÉLECTION ASPI'PROMO</p>
+          <h2>Nos meilleures offres</h2>
+        </div>
+        <p>Des alliés efficaces pour un ménage sans effort.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image image-mint"><span class="sale-badge">-35 %</span><img class="product-illustration" src="images/aspirateur-balai.svg" alt="Aspirateur balai FlexiClean sans fil"></div>
+          <div class="product-info">
+            <p class="product-type">ASPIRATEUR BALAI</p><h3>FlexiClean sans fil</h3>
+            <p class="product-description">Léger, puissant et prêt à vous suivre partout.</p>
+            <div class="price-row"><strong>129,90 €</strong><del>199,90 €</del></div>
+            <button class="add-button" type="button" data-id="flexi" data-name="FlexiClean sans fil" data-price="129.90">Ajouter au panier</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image image-peach"><span class="sale-badge">-25 %</span><img class="product-illustration" src="images/robot-aspirateur.svg" alt="Robot aspirateur Robo'Zen 2-en-1"></div>
+          <div class="product-info">
+            <p class="product-type">ROBOT ASPIRATEUR</p><h3>Robo'Zen 2-en-1</h3>
+            <p class="product-description">Il aspire pendant que vous profitez de votre temps.</p>
+            <div class="price-row"><strong>224,90 €</strong><del>299,90 €</del></div>
+            <button class="add-button" type="button" data-id="robo" data-name="Robo'Zen 2-en-1" data-price="224.90">Ajouter au panier</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-image image-blue"><span class="sale-badge">-20 %</span><img class="product-illustration" src="images/aspirateur-traineau.svg" alt="Aspirateur traîneau MaxiPower 800"></div>
+          <div class="product-info">
+            <p class="product-type">ASPIRATEUR TRAÎNEAU</p><h3>MaxiPower 800</h3>
+            <p class="product-description">Une aspiration puissante pour toute la maison.</p>
+            <div class="price-row"><strong>119,90 €</strong><del>149,90 €</del></div>
+            <button class="add-button" type="button" data-id="maxi" data-name="MaxiPower 800" data-price="119.90">Ajouter au panier</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="boutique.html"><span class="brand-mark" aria-hidden="true">A</span><span>Aspi<span class="brand-accent">'Promo</span></span></a>
+    <p>Projet de démonstration — cette boutique ne vend pas réellement de produits.</p>
+    <a href="index.html">← Retour au portfolio</a>
+  </footer>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-heading">
+      <h2 id="cart-title">Votre panier</h2>
+      <button class="close-button" id="close-cart" type="button" aria-label="Fermer le panier">×</button>
+    </div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Votre panier est vide pour le moment.</p></div>
+    <div class="cart-total"><span>Total</span><strong id="cart-total">0,00 €</strong></div>
+    <button class="checkout-button" id="checkout" type="button" disabled>Finaliser la commande</button>
+    <p class="cart-disclaimer" id="cart-message" role="status">Démo uniquement : aucun paiement réel.</p>
+  </dialog>
+  <script src="boutique.js"></script>
+</body>
+</html>

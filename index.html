@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Camille Durand – Développeuse web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#accueil">Camille Durand</a>
+    <nav aria-label="Navigation principale">
+      <a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Changer de thème" title="Changer de thème">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="wrap">
+    <div class="avatar reveal" aria-hidden="true">👩‍💻</div>
+    <h1 class="reveal">Je construis des sites clairs, rapides et accessibles.</h1>
+    <p class="muted reveal">Développeuse web front-end basée à Paris. Je transforme des idées en interfaces simples à utiliser.</p>
+    <div class="actions reveal">
+      <a class="btn" href="#projets">Voir mes projets</a>
+      <a class="btn ghost" href="#contact">Me contacter</a>
+    </div>
+  </div>
+</section>
+
+<section id="apropos">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <h2>À propos</h2>
+      <p>Passionnée par le web depuis mes premières pages en HTML, j’aime concevoir des interfaces où chaque détail a une raison d’être. Je travaille avec des équipes produit et design pour livrer des sites performants.</p>
+      <p>Quand je ne code pas, je randonne, je photographie et je contribue à des projets open source.</p>
+    </div>
+    <ul class="facts reveal">
+      <li>📍 Paris, France</li>
+      <li>🎓 Master en informatique</li>
+      <li>💼 4 ans d’expérience</li>
+      <li>🟢 Disponible en freelance</li>
+    </ul>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <h2 class="reveal">Compétences</h2>
+    <div class="skills" id="skills"></div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="wrap">
+    <h2 class="reveal">Projets</h2>
+    <p class="muted reveal">Filtrez par catégorie, puis faites défiler le carrousel.</p>
+    <div class="filters reveal" id="filters" role="group" aria-label="Filtrer les projets"></div>
+    <div class="carousel reveal">
+      <div class="slides" id="slides" tabindex="0" aria-label="Carrousel de projets"></div>
+      <div class="nav-row">
+        <span class="count" id="count"></span>
+        <button class="icon-btn" id="prev" aria-label="Projet précédent">‹</button>
+        <button class="icon-btn" id="next" aria-label="Projet suivant">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 class="reveal">Contact</h2>
+    <p class="muted reveal">Un projet, une question ? Écrivez-moi, je réponds sous 48 h.</p>
+    <form id="form" class="reveal" novalidate>
+      <div class="field"><label for="name">Nom</label><input id="name" name="name" autocomplete="name" required><div class="err" id="e-name"></div></div>
+      <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err" id="e-email"></div></div>
+      <div class="field"><label for="msg">Message</label><textarea id="msg" name="msg" required></textarea><div class="err" id="e-msg"></div></div>
+      <button class="btn" type="submit">Envoyer le message</button>
+      <div id="status" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Camille Durand</span>
+    <span id="visits">Visites : …</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
